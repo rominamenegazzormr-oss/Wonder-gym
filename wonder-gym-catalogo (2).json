@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Proteína Whey Gold 1kg",
+      "category": "Proteínas",
+      "price": 38500,
+      "stock": 12,
+      "desc": "Rápida absorción, ideal post-entreno para recuperación y masa muscular.",
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "p2",
+      "name": "Creatina Monohidrato 300g",
+      "category": "Creatinas",
+      "price": 26000,
+      "stock": 18,
+      "desc": "100% pura micronizada. Mejora la fuerza, potencia y rendimiento físico.",
+      "image": "https://images.unsplash.com/photo-1579722820308-d74e571900a9?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "p3",
+      "name": "Pre-Entreno Nitro 240g",
+      "category": "Pre-entrenos",
+      "price": 24500,
+      "stock": 8,
+      "desc": "Energía, foco mental y vasodilatación para entrenamientos intensos.",
+      "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "p4",
+      "name": "Aminoácidos BCAA 2:1:1",
+      "category": "Aminoácidos",
+      "price": 21000,
+      "stock": 10,
+      "desc": "Ayuda a reducir la fatiga y protege la masa muscular durante la sesión.",
+      "image": "https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "p5",
+      "name": "Multivitamínico Sport 60 caps",
+      "category": "Vitaminas",
+      "price": 16500,
+      "stock": 15,
+      "desc": "Soporte diario de vitaminas y minerales para deportistas activos.",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "phone": "5493512315601",
+  "address": "Almagro 2443, Córdoba Capital",
+  "logo": "",
+  "adminPassword": "wondergym2026"
+}
